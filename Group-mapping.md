@@ -1,0 +1,1 @@
+Can I map with my friend so it won't shut the server down? 
